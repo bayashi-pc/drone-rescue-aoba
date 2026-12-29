@@ -1,0 +1,23 @@
+{
+  "name": "DRONE RESCUE 防災ドローン訓練",
+  "short_name": "防災ドローン",
+  "description": "スマホのスティックでドローンを操縦し、土砂崩れや河川氾濫の被害を伝える撮影を練習できます。東京・西新宿の3Dモデルを自由に飛べるフライトモード付き。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#161714",
+  "background_color": "#161714",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
